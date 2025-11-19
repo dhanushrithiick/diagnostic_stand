@@ -1,0 +1,51 @@
+.content{
+    height: 100vh;
+   }
+   
+   .container10{
+   height: 75vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   }
+   
+   .container{
+       width: 339px;
+   }
+   
+   .placeholder{
+       margin: 0;
+       padding: 0;
+       color: black;
+       font-family: roboto;
+       font-size: 16px;
+   }
+   
+   .inputbox{
+    outline: none;
+    width: 319px;
+    height: 36px;
+    border-radius: 10px;
+    padding: 0px 10px;
+    margin-top: 11px;
+    border: none;
+    background-color: #eeeeee;
+   }
+   
+   .button{
+       height: 39px;
+       width: 339px;
+       background: linear-gradient(#1C1C1C,#3A3A3A);
+       border-radius: 10px;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       margin-top: 13px;
+   }
+   
+   .b-text{
+       font-family: roboto;
+       font-size: 12px;
+       color: white;
+   }
+   

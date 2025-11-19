@@ -1,0 +1,44 @@
+.bg{
+    background-color:black;
+    height: 100vh;
+}
+
+.para-card{
+    width: 236px;
+    height: 175px;
+    color: #DADCE0;
+    background-color: #202124;
+    border-radius: 30px;
+}
+ .parameter{
+    font-family: Product Sans Light;
+    font-size: 24px;
+    padding:30px 0 0 30px;
+}
+
+.value{
+    font-family: product sans;
+    font-size: 28px;
+    padding:15px 0 0 30px;
+    color: white;
+}
+
+.row1{
+    display: flex;
+    justify-content: space-around;
+    width: 872px;
+}
+
+.row2{
+    display: flex;
+    justify-content: center;
+    margin:60px;
+}
+
+.title{
+    font-family: product sans;
+    text-align: center;
+    font-size: 36px;
+    padding: 120px 0 0 0 ;
+    color: white;
+}
